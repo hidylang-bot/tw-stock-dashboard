@@ -1,27 +1,27 @@
 {
-  "date": "20261127",
-  "generated_at": "2026-11-28 03:02:12",
+  "date": "20261130",
+  "generated_at": "2026-12-01 06:41:21",
   "taiex": {
-    "index": 39308.08,
-    "change": 156.27,
-    "change_pct": 0.4,
-    "volume": 694660790531.0,
-    "prev_volume": 845336632675.0,
-    "volume_change": -17.82,
-    "date": "20261127"
+    "index": 41119.55,
+    "change": 1811.47,
+    "change_pct": 4.61,
+    "volume": 1044432522234.0,
+    "prev_volume": 694660790531.0,
+    "volume_change": 50.35,
+    "date": "20261130"
   },
   "institutional": {
-    "foreign_buy": 287725324729.0,
-    "foreign_sell": 317353391369.0,
-    "foreign_net": -29628066640.0,
-    "foreign_prev_net": -49181133625.0,
-    "trust_buy": 35209646059.0,
-    "trust_sell": 26689029648.0,
-    "trust_net": 8520616411.0,
-    "trust_prev_net": 21213076619.0,
-    "dealer_net": 2031596645.0,
-    "dealer_buy": 8189248944.0,
-    "dealer_sell": 6157652299.0
+    "foreign_buy": 563395429672.0,
+    "foreign_sell": 529140798842.0,
+    "foreign_net": 34254630830.0,
+    "foreign_prev_net": -29628066640.0,
+    "trust_buy": 46693896620.0,
+    "trust_sell": 34257173343.0,
+    "trust_net": 12436723277.0,
+    "trust_prev_net": 8520616411.0,
+    "dealer_net": 426454908.0,
+    "dealer_buy": 8081861989.0,
+    "dealer_sell": 7655407081.0
   },
   "foreign_top10": {
     "top_buy": [
@@ -171,28 +171,24 @@
     "data_date": "20261127"
   },
   "margin": {
-    "margin_balance": 8724920.0,
-    "margin_change": -101506,
-    "margin_balance_amount": 430171978000.0,
-    "short_balance": 184790.0,
-    "short_change": 11169,
-    "date": "2026-11-27",
+    "margin_balance": 8711811.0,
+    "margin_change": -13105,
+    "margin_balance_amount": 431064581000.0,
+    "short_balance": 188175.0,
+    "short_change": 3385,
+    "date": "2026-11-30",
     "source": "FinMind"
   },
   "breadth": {
-    "tse_up": 1210,
-    "tse_down": 120,
-    "tse_flat": 65,
-    "otc_up": 262.0,
-    "otc_down": 524.0,
-    "otc_flat": 76.0,
-    "otc_date": "20261127"
+    "tse_up": 1028,
+    "tse_down": 273,
+    "tse_flat": 94,
+    "otc_up": 693.0,
+    "otc_down": 138.0,
+    "otc_flat": 45.0,
+    "otc_date": "20261130"
   },
   "usd_index": [
-    {
-      "date": "2026-11-03",
-      "close": 99.87
-    },
     {
       "date": "2026-11-04",
       "close": 99.87
@@ -268,13 +264,13 @@
     {
       "date": "2026-11-28",
       "close": 99.55
+    },
+    {
+      "date": "2026-12-01",
+      "close": 99.41
     }
   ],
   "jpy_rate": [
-    {
-      "date": "2026-11-03",
-      "close": 154.21
-    },
     {
       "date": "2026-11-04",
       "close": 154.21
@@ -350,17 +346,17 @@
     {
       "date": "2026-11-28",
       "close": 156.3
+    },
+    {
+      "date": "2026-12-01",
+      "close": 155.42
     }
   ],
   "vix": {
-    "value": 23.81,
-    "prev_value": 26.8,
-    "date": "2026-11-27",
+    "value": 21.96,
+    "prev_value": 23.81,
+    "date": "2026-11-30",
     "chart": [
-      {
-        "date": "2026-10-19",
-        "close": 18.44
-      },
       {
         "date": "2026-10-20",
         "close": 17.31
@@ -476,54 +472,54 @@
       {
         "date": "2026-11-27",
         "close": 23.81
+      },
+      {
+        "date": "2026-11-30",
+        "close": 21.96
       }
     ],
     "source": "Yahoo Finance",
     "status": "ok"
   },
   "futures": {
-    "close": 39363.0,
-    "change": -129.0,
-    "change_pct": -0.33,
-    "volume": 59337.0,
-    "settlement": 39350.0,
-    "open": 39525.0,
-    "high": 39652.0,
-    "low": 39050.0,
+    "close": 41282.0,
+    "change": 1932.0,
+    "change_pct": 4.91,
+    "volume": 67998.0,
+    "settlement": 41250.0,
+    "open": 40005.0,
+    "high": 41305.0,
+    "low": 40000.0,
     "contract_month": "202612",
-    "data_date": "20261127"
+    "data_date": "20261130"
   },
   "margin_ratio": {
     "ratio": null,
-    "date": "20261127"
+    "date": "20261130"
   },
   "cnn_fg": {
-    "value": 24.8,
-    "label": "extreme fear",
-    "prev_value": 15.6,
+    "value": 29.1,
+    "label": "fear",
+    "prev_value": 24.9,
     "prev_label": null,
-    "week_ago_value": 18.6
+    "week_ago_value": 14.9
   },
   "crypto_fg": {
-    "value": 12,
+    "value": 19,
     "label": "Extreme Fear",
     "prev_value": 11,
     "prev_label": "Extreme Fear"
   },
   "pcr": {
-    "ratio": 46.67,
-    "put_oi": 237611.0,
-    "call_oi": 289506.0
+    "ratio": 60.44,
+    "put_oi": 120277.0,
+    "call_oi": 123283.0
   },
   "us10y": {
-    "value": 4.936,
-    "prev_value": 4.848,
-    "date": "2026-11-27",
+    "value": 4.923,
+    "prev_value": 4.936,
+    "date": "2026-11-30",
     "chart": [
-      {
-        "date": "2026-10-16",
-        "close": 5.098
-      },
       {
         "date": "2026-10-19",
         "close": 5.136
@@ -639,6 +635,10 @@
       {
         "date": "2026-11-27",
         "close": 4.936
+      },
+      {
+        "date": "2026-11-30",
+        "close": 4.923
       }
     ],
     "source": "Yahoo Finance",
@@ -646,57 +646,53 @@
   },
   "futures_oi": {
     "foreign": {
-      "change": -79,
-      "oi": -107503
+      "change": -2454,
+      "oi": -109983
     },
     "trust": {
-      "change": -565,
-      "oi": 104355
+      "change": 1805,
+      "oi": 106160
     },
     "dealer": {
-      "change": -1147,
-      "oi": -3566
+      "change": -386,
+      "oi": -3947
     },
     "total": {
-      "change": -1791,
-      "oi": -6714
+      "change": -1035,
+      "oi": -7770
     }
   },
   "sentiment": {
-    "micro_sentiment": 18.85,
-    "micro_sentiment_prev": 3.54,
-    "mini_sentiment": 18.85,
-    "mini_sentiment_prev": 3.54,
-    "pcr_today": 82.07,
-    "pcr_prev": 85.91,
+    "micro_sentiment": 28.53,
+    "micro_sentiment_prev": 18.85,
+    "mini_sentiment": 28.53,
+    "mini_sentiment_prev": 18.85,
+    "pcr_today": 97.56,
+    "pcr_prev": 82.07,
     "micro_sentiment_chart": [
       {
-        "date": "2026-11-27",
-        "close": 18.85
+        "date": "2026-11-30",
+        "close": 28.53
       }
     ],
     "mini_sentiment_chart": [
       {
-        "date": "2026-11-27",
-        "close": 18.85
+        "date": "2026-11-30",
+        "close": 28.53
       }
     ],
     "pcr_chart": [
       {
-        "date": "2026-11-27",
-        "close": 46.67
+        "date": "2026-11-30",
+        "close": 60.44
       }
     ]
   },
   "on_rrp": {
-    "value": 0.35,
-    "date": "2026-11-27",
-    "prev_value": 0.3,
+    "value": 0.242,
+    "date": "2026-11-30",
+    "prev_value": 0.35,
     "chart": [
-      {
-        "date": "2026-10-15",
-        "close": 1.201
-      },
       {
         "date": "2026-10-16",
         "close": 0.1
@@ -812,6 +808,10 @@
       {
         "date": "2026-11-27",
         "close": 0.35
+      },
+      {
+        "date": "2026-11-30",
+        "close": 0.242
       }
     ]
   }
